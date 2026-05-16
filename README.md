@@ -1,16 +1,60 @@
-# React + Vite
+# Internshala Clone – Internship Search Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A frontend replica of the Internshala internship search page built with **React (Vite)** and **Tailwind CSS**.  
+It fetches real internship data from the Internshala API and provides powerful client‑side filtering.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [Add your deployed link here]  
+📁 **GitHub Repo:** [https://github.com/Shoibal-281612/internpage_clone]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Fetch real internship data** from `https://internshala.com/hiring/search`
+- **Full frontend filtering** (no extra API calls) by:
+  - Profile name
+  - Location
+  - Work from home / Part‑time
+  - Duration (exact match)
+  - Stipend range slider (₹2k – ₹10k)
+  - Starting date (from or after a chosen date)
+  - Maximum duration in months
+  - Special checkpoints:
+    - Internships with job offer
+    - Fast Response
+    - Early Applicant
+    - Internships for women
+- **Responsive design**:
+  - Desktop: Filters sidebar always visible
+  - Mobile: Filters accessible via a “Filters” button (slide‑in overlay)
+- **Pixel‑faithful UI** including:
+  - Navbar with dropdown (Login/Register as student/employee)
+  - Breadcrumb: “Home / Internships”
+  - Training promo banner (with coupon code & timer)
+  - Internship cards with company logo, actively hiring badge, skills tags
+- **Modular code** – custom hooks, separate components, pure filter logic
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **React 18** (with Hooks)
+- **Vite** – fast build tool
+- **Tailwind CSS v4** – utility‑first styling
+- **ESLint** – code linting
+
+---
+
+## 📦 Installation & Setup
+
+### Prerequisites
+
+- Node.js (v16 or later)
+- npm or yarn
+
+### Steps
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/internshala-clone.git
+   cd internshala-clone
